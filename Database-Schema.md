@@ -18,16 +18,21 @@
 | `channel_id` | integer       | not null, indexed, foreign key |
 | `created_at` | datetime      | not null                       |
 | `updated_at` | datetime      | not null                       |
+* `author_id` references `users`
+* `channel_id` references `channels`
 
 **channels**
 | `column name`| `data type`   | `details`                      |
-| :-------------:|:-------------:| :------------------------------:|
+| :-------------:|:-------------:| :---------------------------:|
 | `id`         | integer       | not null, primary key          |
 | `name`       | text          | not null, unique               |
 | `creator_id` | integer       | indexed, foreign key           |
+| `type`       | ENUM          | not null                       |
 | `is_private?`| boolean       | not null                       |
 | `created_at` | datetime      | not null                       |
 | `updated_at` | datetime      | not null                       |
+* `creator_id` references `users`
+* `type` can be c or d
 
 **channel_memberships**
 | `column name`| `data type`   | `details`                      |
@@ -38,3 +43,5 @@
 | `is_admin?`  | boolean       | not null                       |
 | `created_at` | datetime      | not null                       |
 | `updated_at` | datetime      | not null                       |
+* `user_id` references `users`
+* `channel_id` references `channels`
