@@ -1,4 +1,5 @@
 Welcome to the Quicksliver wiki!
 
-Table of Contents  
+## Quicksilver Design Documents
+***
 * [Database Schema](https://github.com/steventouba/Quicksliver/wiki/Database-Schema)
