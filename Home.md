@@ -7,4 +7,5 @@ Welcome to the Quicksliver wiki!
 * [MVP list ](https://github.com/steventouba/Quicksliver/wiki/mvp-list)
 * [Database Schema](https://github.com/steventouba/Quicksliver/wiki/Database-Schema)
 * [Sample State](https://github.com/steventouba/Quicksliver/wiki/sample-state)
-* [Backed Routes](https://github.com/steventouba/Quicksliver/wiki/backend-routes)
+* [Backend Routes](https://github.com/steventouba/Quicksliver/wiki/backend-routes)
+* [Frontend Routes](https://github.com/steventouba/Quicksliver/wiki/frontend-routes)
