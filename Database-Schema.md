@@ -32,14 +32,14 @@
 | `created_at` | datetime      | not null                       |
 | `updated_at` | datetime      | not null                       |
 * `creator_id` references `users`
-* `type` can be c or d
+* `type` can be 0: channel or 1: direct message
 
 **`channel_memberships`**
 | `column name`| `data type`   | `details`                      |
 | :-------------:|:-------------:| :-----------------------------:|
 | `id`         | integer       | not null, primary key          |
 | `user_id`    | integer       | not null, indexed, foreign key |
-| `channel_id` | integer       | not null, foreign key          |
+| `channel_id` | integer       | not null, indexed, foreign key |
 | `is_admin?`  | boolean       | not null                       |
 | `created_at` | datetime      | not null                       |
 | `updated_at` | datetime      | not null                       |
