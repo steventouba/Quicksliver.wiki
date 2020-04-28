@@ -1,15 +1,15 @@
-**users**
+**`users`**
 | `column name`     | `data type`   | `details`                      |
 | :------------------:|:-------------:| :------------------------------:|
 | `id`              | integer       | not null, primary key          |
-| `usernmame`       | text          | not null, indexed, unique true |
-| `email`           | text          | not null, indexed, unique true |
-| `password_digest` | text          | not null                       |
-| `session_token`   | text          | not null, indexed, unique      |
+| `usernmame`       | string        | not null, indexed, unique true |
+| `email`           | string        | not null, indexed, unique true |
+| `password_digest` | string        | not null                       |
+| `session_token`   | string        | not null, indexed, unique      |
 | `created_at`      | datetime      | not null                       |
 | `updated_at`      | datetime      | not null                       |
 
-**messages**
+**`messages`**
 | `column name`     | `data type`   | `details`                 |
 | :------------------:|:-------------:| :-------------------------:|
 | `id`         | integer       | not null, primary key          |
@@ -21,7 +21,7 @@
 * `author_id` references `users`
 * `channel_id` references `channels`
 
-**channels**
+**`channels`**
 | `column name`| `data type`   | `details`                      |
 | :-------------:|:-------------:| :---------------------------:|
 | `id`         | integer       | not null, primary key          |
@@ -34,12 +34,12 @@
 * `creator_id` references `users`
 * `type` can be c or d
 
-**channel_memberships**
+**`channel_memberships`**
 | `column name`| `data type`   | `details`                      |
 | :-------------:|:-------------:| :-----------------------------:|
 | `id`         | integer       | not null, primary key          |
-| `user_id`    | integer       | indexed, foreign key           |
-| `channel_id` | boolean       | not null                       |
+| `user_id`    | integer       | not null, indexed, foreign key |
+| `channel_id` | integer       | not null, foreign key          |
 | `is_admin?`  | boolean       | not null                       |
 | `created_at` | datetime      | not null                       |
 | `updated_at` | datetime      | not null                       |
