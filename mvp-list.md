@@ -9,9 +9,9 @@ Quicksilver, a Slack clone, is a live chat app that allows users to create direc
 * Users can't use any features without logging in
 3. Production README (0.5 days) 
 4. Live Chat (4 days) 
-* Users can send and receive messages in real time
+* Users can create, send and receive messages in real time
 * Users can send and receive emoji
-* Users can edit sent messages
+* Users can edit and delete sent messages
 5. Channels ( 1 days) 
 * Users can create private or public channels
 * Admins can add or invite additional users  
