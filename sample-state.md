@@ -44,7 +44,6 @@
           type: "1"
         }
       }, 
-      allIds: [1,2,3,4,5]
     }, 
     channelMemberships: { 
       byId: { 
